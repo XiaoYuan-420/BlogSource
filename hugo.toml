@@ -33,7 +33,7 @@ page = "/:slug/"
 [params]
 mainSections = [ "post" ]
 featuredImageField = "image"
-rssFullContent = true
+rssFullContent = false
 favicon = "/favicon.ico"
   [params.author]
     email = "cwxiaoyuan@gmail.com"
